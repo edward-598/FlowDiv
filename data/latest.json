@@ -1,61 +1,61 @@
 {
-  "updatedAt": "2026-12-02T03:16:01.588Z",
-  "tradingDate": "2026-12-01",
+  "updatedAt": "2026-12-03T07:58:24.849Z",
+  "tradingDate": "2026-12-03",
   "priceDates": [
-    "2026-12-01"
+    "2026-12-03"
   ],
-  "status": "收盤與法人資料已更新",
+  "status": "收盤已更新・等待法人資料",
   "source": "TWSE 官方公開資料（STOCK_DAY / T86）",
   "stocks": [
     {
       "code": "2885",
       "name": "元大金",
       "type": "stock",
-      "priceDate": "2026-12-01",
-      "price": 65.1,
-      "change": 0.9,
-      "changePct": 1.401869158878505,
-      "open": 63.3,
-      "high": 65.5,
-      "low": 63.2,
-      "volume": 25459671,
-      "turnover": 1649914031,
+      "priceDate": "2026-12-03",
+      "price": 66,
+      "change": 0.2,
+      "changePct": 0.30395136778115506,
+      "open": 65.5,
+      "high": 66.4,
+      "low": 64.4,
+      "volume": 21147314,
+      "turnover": 1385884923,
       "trend30": {
         "days": 30,
-        "priceDate": "2026-12-01",
-        "ma20": 66.19,
-        "avg30": 68.09,
+        "priceDate": "2026-12-03",
+        "ma20": 65.87,
+        "avg30": 67.74,
         "high30": 74.2,
         "low30": 56.5,
-        "vsMa20Pct": -1.65,
-        "vsAvg30Pct": -4.39,
-        "fromHighPct": -12.26,
-        "fromLowPct": 15.22,
-        "belowMonthLine": true,
+        "vsMa20Pct": 0.19,
+        "vsAvg30Pct": -2.57,
+        "fromHighPct": -11.05,
+        "fromLowPct": 16.81,
+        "belowMonthLine": false,
         "nearHigh": false,
         "tags": [
-          "跌破月線",
-          "低於30日均價 4.4%"
+          "站上月線",
+          "低於30日均價 2.6%"
         ],
         "signal": {
-          "key": "opportunity",
-          "label": "可分批留意",
-          "color": "green",
-          "reason": "跌破月線且已離30日高點一段距離，可觀察止跌與法人回流"
+          "key": "watch",
+          "label": "停看聽",
+          "color": "yellow",
+          "reason": "價格位於短期中間區，先觀察量價與法人方向"
         }
       },
       "institutional": {
-        "foreign": -4238062,
-        "trust": 3086462,
-        "dealer": -52945,
-        "total": -1204545,
-        "estimatedFlowM": -78.4158795
+        "foreign": null,
+        "trust": null,
+        "dealer": null,
+        "total": null,
+        "estimatedFlowM": null
       },
       "dividend": {
         "cash": 1.8,
         "exDate": null,
         "payDate": null,
-        "yield": 2.7649769585253456
+        "yield": 2.7272727272727275
       },
       "risk": {
         "score": 10,
@@ -69,26 +69,26 @@
       "code": "2887",
       "name": "台新新光金",
       "type": "stock",
-      "priceDate": "2026-12-01",
-      "price": 34.3,
-      "change": -0.5,
-      "changePct": -1.4367816091954024,
-      "open": 34.35,
-      "high": 34.8,
-      "low": 33.75,
-      "volume": 78420912,
-      "turnover": 2689002853,
+      "priceDate": "2026-12-03",
+      "price": 33.85,
+      "change": -0.05,
+      "changePct": -0.1474926253687316,
+      "open": 33.9,
+      "high": 33.9,
+      "low": 33.15,
+      "volume": 66262050,
+      "turnover": 2229476011,
       "trend30": {
         "days": 30,
-        "priceDate": "2026-12-01",
-        "ma20": 37.31,
-        "avg30": 38.85,
+        "priceDate": "2026-12-03",
+        "ma20": 36.68,
+        "avg30": 38.33,
         "high30": 42.9,
         "low30": 31.15,
-        "vsMa20Pct": -8.06,
-        "vsAvg30Pct": -11.7,
-        "fromHighPct": -20.05,
-        "fromLowPct": 10.11,
+        "vsMa20Pct": -7.71,
+        "vsAvg30Pct": -11.68,
+        "fromHighPct": -21.1,
+        "fromLowPct": 8.67,
         "belowMonthLine": true,
         "nearHigh": false,
         "tags": [
@@ -103,23 +103,23 @@
         }
       },
       "institutional": {
-        "foreign": -3012296,
-        "trust": -16241000,
-        "dealer": 2146338,
-        "total": -17106958,
-        "estimatedFlowM": -586.7686593999999
+        "foreign": null,
+        "trust": null,
+        "dealer": null,
+        "total": null,
+        "estimatedFlowM": null
       },
       "dividend": {
         "cash": 1,
         "exDate": null,
         "payDate": null,
-        "yield": 2.915451895043732
+        "yield": 2.954209748892171
       },
       "risk": {
-        "score": 28,
+        "score": 10,
         "level": "穩定",
         "reasons": [
-          "法人賣超占成交量比重高"
+          "今日未見明顯異常交易訊號"
         ]
       }
     },
@@ -127,31 +127,31 @@
       "code": "2891",
       "name": "中信金",
       "type": "stock",
-      "priceDate": "2026-12-01",
-      "price": 67.7,
-      "change": -1.1,
-      "changePct": -1.5988372093023258,
-      "open": 68.7,
-      "high": 68.7,
-      "low": 67.3,
-      "volume": 75737985,
-      "turnover": 5154568564,
+      "priceDate": "2026-12-03",
+      "price": 65.2,
+      "change": -1.3,
+      "changePct": -1.954887218045113,
+      "open": 64.7,
+      "high": 65.9,
+      "low": 63.9,
+      "volume": 93680813,
+      "turnover": 6071161604,
       "trend30": {
         "days": 30,
-        "priceDate": "2026-12-01",
-        "ma20": 72.13,
-        "avg30": 72.89,
+        "priceDate": "2026-12-03",
+        "ma20": 71.31,
+        "avg30": 72.45,
         "high30": 80.6,
         "low30": 61.5,
-        "vsMa20Pct": -6.14,
-        "vsAvg30Pct": -7.12,
-        "fromHighPct": -16,
-        "fromLowPct": 10.08,
+        "vsMa20Pct": -8.57,
+        "vsAvg30Pct": -10.01,
+        "fromHighPct": -19.11,
+        "fromLowPct": 6.02,
         "belowMonthLine": true,
         "nearHigh": false,
         "tags": [
           "跌破月線",
-          "低於30日均價 7.1%"
+          "低於30日均價 10.0%"
         ],
         "signal": {
           "key": "opportunity",
@@ -161,23 +161,23 @@
         }
       },
       "institutional": {
-        "foreign": 5362007,
-        "trust": -15491374,
-        "dealer": 920337,
-        "total": -9209030,
-        "estimatedFlowM": -623.451331
+        "foreign": null,
+        "trust": null,
+        "dealer": null,
+        "total": null,
+        "estimatedFlowM": null
       },
       "dividend": {
         "cash": 2.5,
         "exDate": null,
         "payDate": null,
-        "yield": 3.6927621861152145
+        "yield": 3.834355828220859
       },
       "risk": {
-        "score": 20,
+        "score": 18,
         "level": "穩定",
         "reasons": [
-          "法人籌碼偏流出"
+          "成交量明顯放大"
         ]
       }
     },
@@ -185,26 +185,26 @@
       "code": "4915",
       "name": "致伸",
       "type": "stock",
-      "priceDate": "2026-12-01",
-      "price": 45.35,
-      "change": 0.55,
-      "changePct": 1.2276785714285714,
-      "open": 44.6,
-      "high": 46.6,
-      "low": 44.6,
-      "volume": 2949820,
-      "turnover": 135004151,
+      "priceDate": "2026-12-03",
+      "price": 44.3,
+      "change": 0.25,
+      "changePct": 0.5675368898978435,
+      "open": 44.05,
+      "high": 44.45,
+      "low": 43.5,
+      "volume": 1748382,
+      "turnover": 77220960,
       "trend30": {
         "days": 30,
-        "priceDate": "2026-12-01",
-        "ma20": 47.53,
-        "avg30": 51.59,
+        "priceDate": "2026-12-03",
+        "ma20": 46.45,
+        "avg30": 50.42,
         "high30": 63.1,
         "low30": 41.4,
-        "vsMa20Pct": -4.58,
-        "vsAvg30Pct": -12.09,
-        "fromHighPct": -28.13,
-        "fromLowPct": 9.54,
+        "vsMa20Pct": -4.62,
+        "vsAvg30Pct": -12.14,
+        "fromHighPct": -29.79,
+        "fromLowPct": 7,
         "belowMonthLine": true,
         "nearHigh": false,
         "tags": [
@@ -219,24 +219,23 @@
         }
       },
       "institutional": {
-        "foreign": -900972,
-        "trust": 322000,
-        "dealer": 6786,
-        "total": -572186,
-        "estimatedFlowM": -25.9486351
+        "foreign": null,
+        "trust": null,
+        "dealer": null,
+        "total": null,
+        "estimatedFlowM": null
       },
       "dividend": {
         "cash": 4.568,
         "exDate": null,
         "payDate": null,
-        "yield": 10.07276736493936
+        "yield": 10.311512415349886
       },
       "risk": {
-        "score": 38,
-        "level": "留意",
+        "score": 10,
+        "level": "穩定",
         "reasons": [
-          "日內振幅擴大",
-          "法人賣超占成交量比重高"
+          "今日未見明顯異常交易訊號"
         ]
       }
     },
@@ -244,432 +243,26 @@
       "code": "8422",
       "name": "可寧衛*",
       "type": "stock",
-      "priceDate": "2026-12-01",
+      "priceDate": "2026-12-03",
       "price": 22.1,
-      "change": 0.65,
-      "changePct": 3.03030303030303,
-      "open": 21.4,
-      "high": 22.1,
-      "low": 21.35,
-      "volume": 3068373,
-      "turnover": 66779061,
+      "change": 0.45,
+      "changePct": 2.0785219399538106,
+      "open": 21.7,
+      "high": 22.15,
+      "low": 21.65,
+      "volume": 1845601,
+      "turnover": 40513801,
       "trend30": {
         "days": 30,
-        "priceDate": "2026-12-01",
-        "ma20": 22.54,
-        "avg30": 23.48,
+        "priceDate": "2026-12-03",
+        "ma20": 22.37,
+        "avg30": 23.21,
         "high30": 26.4,
         "low30": 20.1,
-        "vsMa20Pct": -1.97,
-        "vsAvg30Pct": -5.86,
+        "vsMa20Pct": -1.2,
+        "vsAvg30Pct": -4.78,
         "fromHighPct": -16.29,
         "fromLowPct": 9.95,
-        "belowMonthLine": true,
-        "nearHigh": false,
-        "tags": [
-          "跌破月線",
-          "低於30日均價 5.9%"
-        ],
-        "signal": {
-          "key": "opportunity",
-          "label": "可分批留意",
-          "color": "green",
-          "reason": "跌破月線且已離30日高點一段距離，可觀察止跌與法人回流"
-        }
-      },
-      "institutional": {
-        "foreign": 600979,
-        "trust": 0,
-        "dealer": -6000,
-        "total": 594979,
-        "estimatedFlowM": 13.149035900000001
-      },
-      "dividend": {
-        "cash": 1,
-        "exDate": null,
-        "payDate": null,
-        "yield": 4.524886877828054
-      },
-      "risk": {
-        "score": 12,
-        "level": "穩定",
-        "reasons": [
-          "今日未見明顯異常交易訊號"
-        ]
-      }
-    },
-    {
-      "code": "0050",
-      "name": "元大台灣50",
-      "type": "etf",
-      "priceDate": "2026-12-01",
-      "price": 97.9,
-      "change": 1,
-      "changePct": 1.0319917440660475,
-      "open": 97,
-      "high": 99.8,
-      "low": 96.75,
-      "volume": 158046454,
-      "turnover": 15539089939,
-      "trend30": {
-        "days": 30,
-        "priceDate": "2026-12-01",
-        "ma20": 95.28,
-        "avg30": 98.94,
-        "high30": 109.2,
-        "low30": 83.5,
-        "vsMa20Pct": 2.75,
-        "vsAvg30Pct": -1.05,
-        "fromHighPct": -10.35,
-        "fromLowPct": 17.25,
-        "belowMonthLine": false,
-        "nearHigh": false,
-        "tags": [
-          "站上月線",
-          "低於30日均價 1.0%"
-        ],
-        "signal": {
-          "key": "watch",
-          "label": "停看聽",
-          "color": "yellow",
-          "reason": "價格位於短期中間區，先觀察量價與法人方向"
-        }
-      },
-      "institutional": {
-        "foreign": 22492653,
-        "trust": 6859000,
-        "dealer": 3120757,
-        "total": 32472410,
-        "estimatedFlowM": 3179.048939
-      },
-      "dividend": {
-        "cash": 0.6,
-        "exDate": null,
-        "payDate": null,
-        "yield": 0.6128702757916241
-      },
-      "risk": {
-        "score": 10,
-        "level": "穩定",
-        "reasons": [
-          "今日未見明顯異常交易訊號"
-        ]
-      }
-    },
-    {
-      "code": "00830",
-      "name": "國泰費城半導體",
-      "type": "etf",
-      "priceDate": "2026-12-01",
-      "price": 69.35,
-      "change": 0.75,
-      "changePct": 1.0932944606413995,
-      "open": 68.95,
-      "high": 70.25,
-      "low": 68.6,
-      "volume": 14684930,
-      "turnover": 1020080918,
-      "trend30": {
-        "days": 30,
-        "priceDate": "2026-12-01",
-        "ma20": 70.42,
-        "avg30": 73.88,
-        "high30": 83.6,
-        "low30": 62.8,
-        "vsMa20Pct": -1.53,
-        "vsAvg30Pct": -6.13,
-        "fromHighPct": -17.05,
-        "fromLowPct": 10.43,
-        "belowMonthLine": true,
-        "nearHigh": false,
-        "tags": [
-          "跌破月線",
-          "低於30日均價 6.1%"
-        ],
-        "signal": {
-          "key": "opportunity",
-          "label": "可分批留意",
-          "color": "green",
-          "reason": "跌破月線且已離30日高點一段距離，可觀察止跌與法人回流"
-        }
-      },
-      "institutional": {
-        "foreign": 1031606,
-        "trust": 0,
-        "dealer": -2449349,
-        "total": -1417743,
-        "estimatedFlowM": -98.32047705
-      },
-      "dividend": {
-        "cash": 9,
-        "exDate": null,
-        "payDate": null,
-        "yield": 12.977649603460709
-      },
-      "risk": {
-        "score": 20,
-        "level": "穩定",
-        "reasons": [
-          "法人籌碼偏流出"
-        ]
-      }
-    },
-    {
-      "code": "009805",
-      "name": "台新美國電力基建",
-      "type": "etf",
-      "priceDate": "2026-12-01",
-      "price": 14.05,
-      "change": 0.1,
-      "changePct": 0.7168458781362007,
-      "open": 14.02,
-      "high": 14.11,
-      "low": 14.02,
-      "volume": 2678636,
-      "turnover": 37685198,
-      "trend30": {
-        "days": 30,
-        "priceDate": "2026-12-01",
-        "ma20": 14.03,
-        "avg30": 14.17,
-        "high30": 14.94,
-        "low30": 13.06,
-        "vsMa20Pct": 0.13,
-        "vsAvg30Pct": -0.88,
-        "fromHighPct": -5.96,
-        "fromLowPct": 7.58,
-        "belowMonthLine": false,
-        "nearHigh": false,
-        "tags": [
-          "站上月線",
-          "低於30日均價 0.9%"
-        ],
-        "signal": {
-          "key": "watch",
-          "label": "停看聽",
-          "color": "yellow",
-          "reason": "價格位於短期中間區，先觀察量價與法人方向"
-        }
-      },
-      "institutional": {
-        "foreign": 429000,
-        "trust": 0,
-        "dealer": 588945,
-        "total": 1017945,
-        "estimatedFlowM": 14.30212725
-      },
-      "dividend": {
-        "cash": 0.3,
-        "exDate": null,
-        "payDate": null,
-        "yield": 2.1352313167259784
-      },
-      "risk": {
-        "score": 10,
-        "level": "穩定",
-        "reasons": [
-          "今日未見明顯異常交易訊號"
-        ]
-      }
-    },
-    {
-      "code": "1301",
-      "name": "台塑",
-      "type": "stock",
-      "priceDate": "2026-12-01",
-      "price": 63.3,
-      "change": 0.8,
-      "changePct": 1.28,
-      "open": 61.9,
-      "high": 64.5,
-      "low": 61.8,
-      "volume": 19711322,
-      "turnover": 1253534027,
-      "trend30": {
-        "days": 30,
-        "priceDate": "2026-12-01",
-        "ma20": 64.06,
-        "avg30": 67.44,
-        "high30": 81,
-        "low30": 54.3,
-        "vsMa20Pct": -1.19,
-        "vsAvg30Pct": -6.14,
-        "fromHighPct": -21.85,
-        "fromLowPct": 16.57,
-        "belowMonthLine": true,
-        "nearHigh": false,
-        "tags": [
-          "跌破月線",
-          "低於30日均價 6.1%"
-        ],
-        "signal": {
-          "key": "opportunity",
-          "label": "可分批留意",
-          "color": "green",
-          "reason": "跌破月線且已離30日高點一段距離，可觀察止跌與法人回流"
-        }
-      },
-      "institutional": {
-        "foreign": 4767778,
-        "trust": -1206000,
-        "dealer": 120806,
-        "total": 3682584,
-        "estimatedFlowM": 233.10756719999998
-      },
-      "dividend": {
-        "cash": 0.5,
-        "exDate": null,
-        "payDate": null,
-        "yield": 0.7898894154818327
-      },
-      "risk": {
-        "score": 15,
-        "level": "穩定",
-        "reasons": [
-          "日內振幅擴大"
-        ]
-      }
-    },
-    {
-      "code": "1717",
-      "name": "長興",
-      "type": "stock",
-      "priceDate": "2026-12-01",
-      "price": 56.6,
-      "change": 1.8,
-      "changePct": 3.2846715328467155,
-      "open": 54.6,
-      "high": 57.5,
-      "low": 54.6,
-      "volume": 3054007,
-      "turnover": 172251504,
-      "trend30": {
-        "days": 30,
-        "priceDate": "2026-12-01",
-        "ma20": 56.54,
-        "avg30": 60.56,
-        "high30": 73.8,
-        "low30": 46.2,
-        "vsMa20Pct": 0.11,
-        "vsAvg30Pct": -6.54,
-        "fromHighPct": -23.31,
-        "fromLowPct": 22.51,
-        "belowMonthLine": false,
-        "nearHigh": false,
-        "tags": [
-          "站上月線",
-          "低於30日均價 6.5%"
-        ],
-        "signal": {
-          "key": "opportunity",
-          "label": "可分批留意",
-          "color": "green",
-          "reason": "價格低於30日均價，估值位置相對不追高，仍需確認趨勢"
-        }
-      },
-      "institutional": {
-        "foreign": 76797,
-        "trust": 439,
-        "dealer": -23412,
-        "total": 53824,
-        "estimatedFlowM": 3.0464384
-      },
-      "dividend": {
-        "cash": 1,
-        "exDate": null,
-        "payDate": null,
-        "yield": 1.76678445229682
-      },
-      "risk": {
-        "score": 27,
-        "level": "穩定",
-        "reasons": [
-          "日內振幅擴大"
-        ]
-      }
-    },
-    {
-      "code": "2303",
-      "name": "聯電",
-      "type": "stock",
-      "priceDate": "2026-12-01",
-      "price": 94.8,
-      "change": 3.2,
-      "changePct": 3.4934497816593892,
-      "open": 91.8,
-      "high": 99.2,
-      "low": 91.2,
-      "volume": 189719751,
-      "turnover": 18150827855,
-      "trend30": {
-        "days": 30,
-        "priceDate": "2026-12-01",
-        "ma20": 94.21,
-        "avg30": 102.89,
-        "high30": 132,
-        "low30": 79.4,
-        "vsMa20Pct": 0.63,
-        "vsAvg30Pct": -7.86,
-        "fromHighPct": -28.18,
-        "fromLowPct": 19.4,
-        "belowMonthLine": false,
-        "nearHigh": false,
-        "tags": [
-          "站上月線",
-          "低於30日均價 7.9%"
-        ],
-        "signal": {
-          "key": "opportunity",
-          "label": "可分批留意",
-          "color": "green",
-          "reason": "價格低於30日均價，估值位置相對不追高，仍需確認趨勢"
-        }
-      },
-      "institutional": {
-        "foreign": -24608349,
-        "trust": 22253665,
-        "dealer": 1041404,
-        "total": -1313280,
-        "estimatedFlowM": -124.498944
-      },
-      "dividend": {
-        "cash": 2.6,
-        "exDate": null,
-        "payDate": null,
-        "yield": 2.7426160337552745
-      },
-      "risk": {
-        "score": 35,
-        "level": "留意",
-        "reasons": [
-          "日內振幅偏高"
-        ]
-      }
-    },
-    {
-      "code": "2882",
-      "name": "國泰金",
-      "type": "stock",
-      "priceDate": "2026-12-01",
-      "price": 104,
-      "change": -0.5,
-      "changePct": -0.4784688995215311,
-      "open": 103.5,
-      "high": 104.5,
-      "low": 101,
-      "volume": 74190320,
-      "turnover": 7623691888,
-      "trend30": {
-        "days": 30,
-        "priceDate": "2026-12-01",
-        "ma20": 106.8,
-        "avg30": 109.3,
-        "high30": 117.5,
-        "low30": 91.5,
-        "vsMa20Pct": -2.62,
-        "vsAvg30Pct": -4.85,
-        "fromHighPct": -11.49,
-        "fromLowPct": 13.66,
         "belowMonthLine": true,
         "nearHigh": false,
         "tags": [
@@ -684,20 +277,195 @@
         }
       },
       "institutional": {
-        "foreign": 11870864,
-        "trust": -15900245,
-        "dealer": 303970,
-        "total": -3725411,
-        "estimatedFlowM": -387.442744
+        "foreign": null,
+        "trust": null,
+        "dealer": null,
+        "total": null,
+        "estimatedFlowM": null
       },
       "dividend": {
-        "cash": 3.5,
+        "cash": 1,
         "exDate": null,
         "payDate": null,
-        "yield": 3.3653846153846154
+        "yield": 4.524886877828054
       },
       "risk": {
-        "score": 18,
+        "score": 17,
+        "level": "穩定",
+        "reasons": [
+          "今日未見明顯異常交易訊號"
+        ]
+      }
+    },
+    {
+      "code": "0050",
+      "name": "元大台灣50",
+      "type": "etf",
+      "priceDate": "2026-12-03",
+      "price": 99.2,
+      "change": 1.9,
+      "changePct": 1.9527235354573482,
+      "open": 97.1,
+      "high": 99.4,
+      "low": 97,
+      "volume": 94145212,
+      "turnover": 9289965061,
+      "trend30": {
+        "days": 30,
+        "priceDate": "2026-12-03",
+        "ma20": 95.25,
+        "avg30": 98.31,
+        "high30": 109.2,
+        "low30": 83.5,
+        "vsMa20Pct": 4.14,
+        "vsAvg30Pct": 0.91,
+        "fromHighPct": -9.16,
+        "fromLowPct": 18.8,
+        "belowMonthLine": false,
+        "nearHigh": false,
+        "tags": [
+          "站上月線",
+          "高於30日均價 0.9%"
+        ],
+        "signal": {
+          "key": "watch",
+          "label": "停看聽",
+          "color": "yellow",
+          "reason": "價格位於短期中間區，先觀察量價與法人方向"
+        }
+      },
+      "institutional": {
+        "foreign": null,
+        "trust": null,
+        "dealer": null,
+        "total": null,
+        "estimatedFlowM": null
+      },
+      "dividend": {
+        "cash": 0.6,
+        "exDate": null,
+        "payDate": null,
+        "yield": 0.6048387096774194
+      },
+      "risk": {
+        "score": 10,
+        "level": "穩定",
+        "reasons": [
+          "今日未見明顯異常交易訊號"
+        ]
+      }
+    },
+    {
+      "code": "00830",
+      "name": "國泰費城半導體",
+      "type": "etf",
+      "priceDate": "2026-12-03",
+      "price": 70.9,
+      "change": 1.05,
+      "changePct": 1.5032211882605582,
+      "open": 69.8,
+      "high": 71.45,
+      "low": 69.65,
+      "volume": 16183902,
+      "turnover": 1144909830,
+      "trend30": {
+        "days": 30,
+        "priceDate": "2026-12-03",
+        "ma20": 69.96,
+        "avg30": 73.12,
+        "high30": 83.6,
+        "low30": 62.8,
+        "vsMa20Pct": 1.34,
+        "vsAvg30Pct": -3.04,
+        "fromHighPct": -15.19,
+        "fromLowPct": 12.9,
+        "belowMonthLine": false,
+        "nearHigh": false,
+        "tags": [
+          "站上月線",
+          "低於30日均價 3.0%"
+        ],
+        "signal": {
+          "key": "opportunity",
+          "label": "可分批留意",
+          "color": "green",
+          "reason": "價格低於30日均價，估值位置相對不追高，仍需確認趨勢"
+        }
+      },
+      "institutional": {
+        "foreign": null,
+        "trust": null,
+        "dealer": null,
+        "total": null,
+        "estimatedFlowM": null
+      },
+      "dividend": {
+        "cash": 9,
+        "exDate": null,
+        "payDate": null,
+        "yield": 12.693935119887165
+      },
+      "risk": {
+        "score": 10,
+        "level": "穩定",
+        "reasons": [
+          "今日未見明顯異常交易訊號"
+        ]
+      }
+    },
+    {
+      "code": "009805",
+      "name": "台新美國電力基建",
+      "type": "etf",
+      "priceDate": "2026-12-03",
+      "price": 14.83,
+      "change": 0.43,
+      "changePct": 2.9861111111111107,
+      "open": 14.66,
+      "high": 14.85,
+      "low": 14.66,
+      "volume": 7194827,
+      "turnover": 106297135,
+      "trend30": {
+        "days": 30,
+        "priceDate": "2026-12-03",
+        "ma20": 14.04,
+        "avg30": 14.18,
+        "high30": 14.94,
+        "low30": 13.06,
+        "vsMa20Pct": 5.62,
+        "vsAvg30Pct": 4.57,
+        "fromHighPct": -0.74,
+        "fromLowPct": 13.55,
+        "belowMonthLine": false,
+        "nearHigh": true,
+        "tags": [
+          "站上月線",
+          "接近30日高點",
+          "高於30日均價 4.6%"
+        ],
+        "signal": {
+          "key": "caution",
+          "label": "不追價",
+          "color": "pink",
+          "reason": "接近30日高點且明顯高於月線，短線追價風險偏高"
+        }
+      },
+      "institutional": {
+        "foreign": null,
+        "trust": null,
+        "dealer": null,
+        "total": null,
+        "estimatedFlowM": null
+      },
+      "dividend": {
+        "cash": 0.3,
+        "exDate": null,
+        "payDate": null,
+        "yield": 2.0229265003371544
+      },
+      "risk": {
+        "score": 25,
         "level": "穩定",
         "reasons": [
           "成交量明顯放大"
@@ -705,34 +473,34 @@
       }
     },
     {
-      "code": "2883",
-      "name": "凱基金",
+      "code": "1301",
+      "name": "台塑",
       "type": "stock",
-      "priceDate": "2026-12-01",
-      "price": 30.7,
-      "change": 0.05,
-      "changePct": 0.1631321370309951,
-      "open": 30.1,
-      "high": 31,
-      "low": 30.05,
-      "volume": 36995432,
-      "turnover": 1129278047,
+      "priceDate": "2026-12-03",
+      "price": 63,
+      "change": 1.6,
+      "changePct": 2.6058631921824107,
+      "open": 61.6,
+      "high": 63.3,
+      "low": 61.3,
+      "volume": 14372526,
+      "turnover": 898346590,
       "trend30": {
         "days": 30,
-        "priceDate": "2026-12-01",
-        "ma20": 32.93,
-        "avg30": 34.52,
-        "high30": 39.3,
-        "low30": 28.1,
-        "vsMa20Pct": -6.77,
-        "vsAvg30Pct": -11.06,
-        "fromHighPct": -21.88,
-        "fromLowPct": 9.25,
+        "priceDate": "2026-12-03",
+        "ma20": 63.58,
+        "avg30": 66.48,
+        "high30": 78.2,
+        "low30": 54.3,
+        "vsMa20Pct": -0.9,
+        "vsAvg30Pct": -5.24,
+        "fromHighPct": -19.44,
+        "fromLowPct": 16.02,
         "belowMonthLine": true,
         "nearHigh": false,
         "tags": [
           "跌破月線",
-          "低於30日均價 11.1%"
+          "低於30日均價 5.2%"
         ],
         "signal": {
           "key": "opportunity",
@@ -742,17 +510,250 @@
         }
       },
       "institutional": {
-        "foreign": 1542276,
-        "trust": -2816285,
-        "dealer": 98768,
-        "total": -1175241,
-        "estimatedFlowM": -36.079898699999994
+        "foreign": null,
+        "trust": null,
+        "dealer": null,
+        "total": null,
+        "estimatedFlowM": null
+      },
+      "dividend": {
+        "cash": 0.5,
+        "exDate": null,
+        "payDate": null,
+        "yield": 0.7936507936507936
+      },
+      "risk": {
+        "score": 17,
+        "level": "穩定",
+        "reasons": [
+          "今日未見明顯異常交易訊號"
+        ]
+      }
+    },
+    {
+      "code": "1717",
+      "name": "長興",
+      "type": "stock",
+      "priceDate": "2026-12-03",
+      "price": 56.3,
+      "change": 2,
+      "changePct": 3.683241252302026,
+      "open": 54.5,
+      "high": 56.4,
+      "low": 54.3,
+      "volume": 2693286,
+      "turnover": 150454181,
+      "trend30": {
+        "days": 30,
+        "priceDate": "2026-12-03",
+        "ma20": 55.92,
+        "avg30": 59.44,
+        "high30": 73,
+        "low30": 46.2,
+        "vsMa20Pct": 0.67,
+        "vsAvg30Pct": -5.29,
+        "fromHighPct": -22.88,
+        "fromLowPct": 21.86,
+        "belowMonthLine": false,
+        "nearHigh": false,
+        "tags": [
+          "站上月線",
+          "低於30日均價 5.3%"
+        ],
+        "signal": {
+          "key": "opportunity",
+          "label": "可分批留意",
+          "color": "green",
+          "reason": "價格低於30日均價，估值位置相對不追高，仍需確認趨勢"
+        }
+      },
+      "institutional": {
+        "foreign": null,
+        "trust": null,
+        "dealer": null,
+        "total": null,
+        "estimatedFlowM": null
       },
       "dividend": {
         "cash": 1,
         "exDate": null,
         "payDate": null,
-        "yield": 3.257328990228013
+        "yield": 1.7761989342806397
+      },
+      "risk": {
+        "score": 17,
+        "level": "穩定",
+        "reasons": [
+          "今日未見明顯異常交易訊號"
+        ]
+      }
+    },
+    {
+      "code": "2303",
+      "name": "聯電",
+      "type": "stock",
+      "priceDate": "2026-12-03",
+      "price": 94.7,
+      "change": 1.8,
+      "changePct": 1.9375672766415502,
+      "open": 92.2,
+      "high": 94.9,
+      "low": 92,
+      "volume": 66930530,
+      "turnover": 6270947798,
+      "trend30": {
+        "days": 30,
+        "priceDate": "2026-12-03",
+        "ma20": 93.4,
+        "avg30": 100.53,
+        "high30": 131,
+        "low30": 79.4,
+        "vsMa20Pct": 1.4,
+        "vsAvg30Pct": -5.8,
+        "fromHighPct": -27.71,
+        "fromLowPct": 19.27,
+        "belowMonthLine": false,
+        "nearHigh": false,
+        "tags": [
+          "站上月線",
+          "低於30日均價 5.8%"
+        ],
+        "signal": {
+          "key": "opportunity",
+          "label": "可分批留意",
+          "color": "green",
+          "reason": "價格低於30日均價，估值位置相對不追高，仍需確認趨勢"
+        }
+      },
+      "institutional": {
+        "foreign": null,
+        "trust": null,
+        "dealer": null,
+        "total": null,
+        "estimatedFlowM": null
+      },
+      "dividend": {
+        "cash": 2.6,
+        "exDate": null,
+        "payDate": null,
+        "yield": 2.7455121436114043
+      },
+      "risk": {
+        "score": 10,
+        "level": "穩定",
+        "reasons": [
+          "今日未見明顯異常交易訊號"
+        ]
+      }
+    },
+    {
+      "code": "2882",
+      "name": "國泰金",
+      "type": "stock",
+      "priceDate": "2026-12-03",
+      "price": 100.5,
+      "change": -1.5,
+      "changePct": -1.4705882352941175,
+      "open": 103.5,
+      "high": 103.5,
+      "low": 97.2,
+      "volume": 78094534,
+      "turnover": 7789733745,
+      "trend30": {
+        "days": 30,
+        "priceDate": "2026-12-03",
+        "ma20": 105.77,
+        "avg30": 108.56,
+        "high30": 117.5,
+        "low30": 91.5,
+        "vsMa20Pct": -4.98,
+        "vsAvg30Pct": -7.43,
+        "fromHighPct": -14.47,
+        "fromLowPct": 9.84,
+        "belowMonthLine": true,
+        "nearHigh": false,
+        "tags": [
+          "跌破月線",
+          "低於30日均價 7.4%"
+        ],
+        "signal": {
+          "key": "opportunity",
+          "label": "可分批留意",
+          "color": "green",
+          "reason": "跌破月線且已離30日高點一段距離，可觀察止跌與法人回流"
+        }
+      },
+      "institutional": {
+        "foreign": null,
+        "trust": null,
+        "dealer": null,
+        "total": null,
+        "estimatedFlowM": null
+      },
+      "dividend": {
+        "cash": 3.5,
+        "exDate": null,
+        "payDate": null,
+        "yield": 3.482587064676617
+      },
+      "risk": {
+        "score": 28,
+        "level": "穩定",
+        "reasons": [
+          "日內振幅擴大",
+          "成交量明顯放大"
+        ]
+      }
+    },
+    {
+      "code": "2883",
+      "name": "凱基金",
+      "type": "stock",
+      "priceDate": "2026-12-03",
+      "price": 30.3,
+      "change": -0.45,
+      "changePct": -1.4634146341463417,
+      "open": 30.7,
+      "high": 30.7,
+      "low": 30.2,
+      "volume": 31152944,
+      "turnover": 947469120,
+      "trend30": {
+        "days": 30,
+        "priceDate": "2026-12-03",
+        "ma20": 32.52,
+        "avg30": 34.04,
+        "high30": 39.3,
+        "low30": 28.1,
+        "vsMa20Pct": -6.84,
+        "vsAvg30Pct": -10.98,
+        "fromHighPct": -22.9,
+        "fromLowPct": 7.83,
+        "belowMonthLine": true,
+        "nearHigh": false,
+        "tags": [
+          "跌破月線",
+          "低於30日均價 11.0%"
+        ],
+        "signal": {
+          "key": "opportunity",
+          "label": "可分批留意",
+          "color": "green",
+          "reason": "跌破月線且已離30日高點一段距離，可觀察止跌與法人回流"
+        }
+      },
+      "institutional": {
+        "foreign": null,
+        "trust": null,
+        "dealer": null,
+        "total": null,
+        "estimatedFlowM": null
+      },
+      "dividend": {
+        "cash": 1,
+        "exDate": null,
+        "payDate": null,
+        "yield": 3.3003300330033
       },
       "risk": {
         "score": 10,
@@ -766,31 +767,31 @@
       "code": "2330",
       "name": "台積電",
       "type": "stock",
-      "priceDate": "2026-12-01",
-      "price": 2280,
-      "change": 0,
-      "changePct": 0,
-      "open": 2270,
-      "high": 2335,
-      "low": 2270,
-      "volume": 40249937,
-      "turnover": 92405821913,
+      "priceDate": "2026-12-03",
+      "price": 2315,
+      "change": 5,
+      "changePct": 0.21645021645021645,
+      "open": 2300,
+      "high": 2330,
+      "low": 2280,
+      "volume": 24847280,
+      "turnover": 57417712495,
       "trend30": {
         "days": 30,
-        "priceDate": "2026-12-01",
-        "ma20": 2209.75,
-        "avg30": 2268.67,
+        "priceDate": "2026-12-03",
+        "ma20": 2216,
+        "avg30": 2262,
         "high30": 2435,
         "low30": 1970,
-        "vsMa20Pct": 3.18,
-        "vsAvg30Pct": 0.5,
-        "fromHighPct": -6.37,
-        "fromLowPct": 15.74,
+        "vsMa20Pct": 4.47,
+        "vsAvg30Pct": 2.34,
+        "fromHighPct": -4.93,
+        "fromLowPct": 17.51,
         "belowMonthLine": false,
         "nearHigh": false,
         "tags": [
           "站上月線",
-          "高於30日均價 0.5%"
+          "高於30日均價 2.3%"
         ],
         "signal": {
           "key": "watch",
@@ -800,17 +801,17 @@
         }
       },
       "institutional": {
-        "foreign": -1149375,
-        "trust": -490787,
-        "dealer": 186658,
-        "total": -1453504,
-        "estimatedFlowM": -3313.98912
+        "foreign": null,
+        "trust": null,
+        "dealer": null,
+        "total": null,
+        "estimatedFlowM": null
       },
       "dividend": {
         "cash": 6.00003573,
         "exDate": null,
         "payDate": null,
-        "yield": 0.26315946184210526
+        "yield": 0.2591808090712743
       },
       "risk": {
         "score": 10,
