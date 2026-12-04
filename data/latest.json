@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-04T06:52:50.620Z",
+  "updatedAt": "2026-12-04T16:12:34.381Z",
   "tradingDate": "2026-12-04",
   "priceDates": [
     "2026-12-04"
   ],
-  "status": "收盤已更新・等待法人資料",
+  "status": "收盤與法人資料已更新",
   "source": "TWSE 官方公開資料（STOCK_DAY / T86）",
   "stocks": [
     {
@@ -18,8 +18,8 @@
       "open": 66,
       "high": 66.3,
       "low": 63.7,
-      "volume": 24707558,
-      "turnover": 1605771880,
+      "volume": 25307558,
+      "turnover": 1649331880,
       "trend30": {
         "days": 30,
         "priceDate": "2026-12-04",
@@ -45,11 +45,11 @@
         }
       },
       "institutional": {
-        "foreign": null,
-        "trust": null,
-        "dealer": null,
-        "total": null,
-        "estimatedFlowM": null
+        "foreign": -863076,
+        "trust": -2279000,
+        "dealer": 82792,
+        "total": -3059284,
+        "estimatedFlowM": -194.87639080000002
       },
       "dividend": {
         "cash": 1.8,
@@ -58,10 +58,11 @@
         "yield": 2.82574568288854
       },
       "risk": {
-        "score": 27,
-        "level": "穩定",
+        "score": 37,
+        "level": "留意",
         "reasons": [
-          "下跌且收盤接近日低"
+          "下跌且收盤接近日低",
+          "法人籌碼偏流出"
         ]
       }
     },
@@ -103,11 +104,11 @@
         }
       },
       "institutional": {
-        "foreign": null,
-        "trust": null,
-        "dealer": null,
-        "total": null,
-        "estimatedFlowM": null
+        "foreign": 1996890,
+        "trust": -199000,
+        "dealer": 12411,
+        "total": 1810301,
+        "estimatedFlowM": 60.554568450000005
       },
       "dividend": {
         "cash": 1,
@@ -134,8 +135,8 @@
       "open": 65.3,
       "high": 65.4,
       "low": 63.6,
-      "volume": 45365560,
-      "turnover": 2916695994,
+      "volume": 47686560,
+      "turnover": 3066363544,
       "trend30": {
         "days": 30,
         "priceDate": "2026-12-04",
@@ -161,11 +162,11 @@
         }
       },
       "institutional": {
-        "foreign": null,
-        "trust": null,
-        "dealer": null,
-        "total": null,
-        "estimatedFlowM": null
+        "foreign": -9011765,
+        "trust": -874241,
+        "dealer": 71518,
+        "total": -9814488,
+        "estimatedFlowM": -624.2014368000001
       },
       "dividend": {
         "cash": 2.5,
@@ -174,10 +175,11 @@
         "yield": 3.930817610062893
       },
       "risk": {
-        "score": 27,
-        "level": "穩定",
+        "score": 45,
+        "level": "留意",
         "reasons": [
-          "下跌且收盤接近日低"
+          "下跌且收盤接近日低",
+          "法人賣超占成交量比重高"
         ]
       }
     },
@@ -219,11 +221,11 @@
         }
       },
       "institutional": {
-        "foreign": null,
-        "trust": null,
-        "dealer": null,
-        "total": null,
-        "estimatedFlowM": null
+        "foreign": -641839,
+        "trust": -87000,
+        "dealer": -41777,
+        "total": -770616,
+        "estimatedFlowM": -33.2520804
       },
       "dividend": {
         "cash": 4.568,
@@ -232,10 +234,11 @@
         "yield": 10.58632676709154
       },
       "risk": {
-        "score": 27,
-        "level": "穩定",
+        "score": 45,
+        "level": "留意",
         "reasons": [
-          "下跌且收盤接近日低"
+          "下跌且收盤接近日低",
+          "法人賣超占成交量比重高"
         ]
       }
     },
@@ -277,11 +280,11 @@
         }
       },
       "institutional": {
-        "foreign": null,
-        "trust": null,
-        "dealer": null,
-        "total": null,
-        "estimatedFlowM": null
+        "foreign": 82980,
+        "trust": 0,
+        "dealer": -152000,
+        "total": -69020,
+        "estimatedFlowM": -1.51844
       },
       "dividend": {
         "cash": 1,
@@ -335,11 +338,11 @@
         }
       },
       "institutional": {
-        "foreign": null,
-        "trust": null,
-        "dealer": null,
-        "total": null,
-        "estimatedFlowM": null
+        "foreign": -14956457,
+        "trust": 200000,
+        "dealer": -9870102,
+        "total": -24626559,
+        "estimatedFlowM": -2374.0002876
       },
       "dividend": {
         "cash": 0.6,
@@ -348,10 +351,11 @@
         "yield": 0.6224066390041494
       },
       "risk": {
-        "score": 27,
-        "level": "穩定",
+        "score": 45,
+        "level": "留意",
         "reasons": [
-          "下跌且收盤接近日低"
+          "下跌且收盤接近日低",
+          "法人賣超占成交量比重高"
         ]
       }
     },
@@ -393,11 +397,11 @@
         }
       },
       "institutional": {
-        "foreign": null,
-        "trust": null,
-        "dealer": null,
-        "total": null,
-        "estimatedFlowM": null
+        "foreign": 3302470,
+        "trust": 0,
+        "dealer": 399432,
+        "total": 3701902,
+        "estimatedFlowM": 257.0970939
       },
       "dividend": {
         "cash": 9,
@@ -406,7 +410,7 @@
         "yield": 12.958963282937363
       },
       "risk": {
-        "score": 37,
+        "score": 32,
         "level": "留意",
         "reasons": [
           "日內振幅擴大",
@@ -453,11 +457,11 @@
         }
       },
       "institutional": {
-        "foreign": null,
-        "trust": null,
-        "dealer": null,
-        "total": null,
-        "estimatedFlowM": null
+        "foreign": -305800,
+        "trust": 0,
+        "dealer": 949085,
+        "total": 643285,
+        "estimatedFlowM": 9.4048267
       },
       "dividend": {
         "cash": 0.3,
@@ -511,11 +515,11 @@
         }
       },
       "institutional": {
-        "foreign": null,
-        "trust": null,
-        "dealer": null,
-        "total": null,
-        "estimatedFlowM": null
+        "foreign": 222140,
+        "trust": -64000,
+        "dealer": -405040,
+        "total": -246900,
+        "estimatedFlowM": -15.15966
       },
       "dividend": {
         "cash": 0.5,
@@ -569,11 +573,11 @@
         }
       },
       "institutional": {
-        "foreign": null,
-        "trust": null,
-        "dealer": null,
-        "total": null,
-        "estimatedFlowM": null
+        "foreign": 109133,
+        "trust": 0,
+        "dealer": -121298,
+        "total": -12165,
+        "estimatedFlowM": -0.661776
       },
       "dividend": {
         "cash": 1,
@@ -628,11 +632,11 @@
         }
       },
       "institutional": {
-        "foreign": null,
-        "trust": null,
-        "dealer": null,
-        "total": null,
-        "estimatedFlowM": null
+        "foreign": -5434913,
+        "trust": -357378,
+        "dealer": -1344059,
+        "total": -7136350,
+        "estimatedFlowM": -652.976025
       },
       "dividend": {
         "cash": 2.6,
@@ -641,11 +645,12 @@
         "yield": 2.841530054644809
       },
       "risk": {
-        "score": 37,
+        "score": 47,
         "level": "留意",
         "reasons": [
           "日內振幅擴大",
-          "下跌且收盤接近日低"
+          "下跌且收盤接近日低",
+          "法人籌碼偏流出"
         ]
       }
     },
@@ -687,11 +692,11 @@
         }
       },
       "institutional": {
-        "foreign": null,
-        "trust": null,
-        "dealer": null,
-        "total": null,
-        "estimatedFlowM": null
+        "foreign": 592016,
+        "trust": -13544000,
+        "dealer": 34197,
+        "total": -12917787,
+        "estimatedFlowM": -1247.8582241999998
       },
       "dividend": {
         "cash": 3.5,
@@ -700,10 +705,11 @@
         "yield": 3.6231884057971016
       },
       "risk": {
-        "score": 27,
-        "level": "穩定",
+        "score": 45,
+        "level": "留意",
         "reasons": [
-          "下跌且收盤接近日低"
+          "下跌且收盤接近日低",
+          "法人賣超占成交量比重高"
         ]
       }
     },
@@ -745,11 +751,11 @@
         }
       },
       "institutional": {
-        "foreign": null,
-        "trust": null,
-        "dealer": null,
-        "total": null,
-        "estimatedFlowM": null
+        "foreign": -16419870,
+        "trust": 3744000,
+        "dealer": -476243,
+        "total": -13152113,
+        "estimatedFlowM": -389.96015045
       },
       "dividend": {
         "cash": 1,
@@ -758,10 +764,11 @@
         "yield": 3.372681281618887
       },
       "risk": {
-        "score": 27,
-        "level": "穩定",
+        "score": 45,
+        "level": "留意",
         "reasons": [
-          "下跌且收盤接近日低"
+          "下跌且收盤接近日低",
+          "法人賣超占成交量比重高"
         ]
       }
     },
@@ -776,8 +783,8 @@
       "open": 2330,
       "high": 2335,
       "low": 2255,
-      "volume": 28455807,
-      "turnover": 65099928150,
+      "volume": 29037807,
+      "turnover": 66440832805,
       "trend30": {
         "days": 30,
         "priceDate": "2026-12-04",
@@ -803,11 +810,11 @@
         }
       },
       "institutional": {
-        "foreign": null,
-        "trust": null,
-        "dealer": null,
-        "total": null,
-        "estimatedFlowM": null
+        "foreign": -6848017,
+        "trust": -336637,
+        "dealer": -634277,
+        "total": -7818931,
+        "estimatedFlowM": -17670.78406
       },
       "dividend": {
         "cash": 6.00003573,
@@ -816,10 +823,11 @@
         "yield": 0.26548830663716816
       },
       "risk": {
-        "score": 27,
-        "level": "穩定",
+        "score": 45,
+        "level": "留意",
         "reasons": [
-          "下跌且收盤接近日低"
+          "下跌且收盤接近日低",
+          "法人賣超占成交量比重高"
         ]
       }
     }
